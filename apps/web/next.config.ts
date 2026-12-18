@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/contact",
-        destination: "https://cal.com/erikmartin",
+        destination: "mailto:hi@erikmartin.dev",
         permanent: false,
       },
     ];
