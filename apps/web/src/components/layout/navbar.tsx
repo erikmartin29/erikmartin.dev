@@ -13,7 +13,7 @@ const NAV_LINKS = [
   { href: "/blog", label: "BLOG" },
 ];
 
-const BOOK_TIME_URL = "https://cal.com/erikmartin";
+const CONTACT_URL = "mailto:hi@erikmartin.dev";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -54,12 +54,10 @@ export function Navbar() {
 
         {/* Desktop CTA */}
         <a
-          href={BOOK_TIME_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={CONTACT_URL}
           className="select-none hidden md:inline-flex font-mono text-[13px] rounded-full tracking-wide border border-border px-4 py-1.5 transition-opacity hover:opacity-70 bg-foreground text-background"
         >
-          BOOK TIME
+          CONTACT
         </a>
 
         {/* Mobile only: hamburger */}
@@ -107,13 +105,11 @@ export function Navbar() {
             );
           })}
           <a
-            href={BOOK_TIME_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={CONTACT_URL}
             onClick={() => setMobileOpen(false)}
             className="select-none font-mono text-[13px] rounded-full tracking-wide border border-border px-4 py-2 mt-2 w-fit transition-opacity hover:opacity-70 bg-foreground text-background"
           >
-            BOOK TIME
+            CONTACT
           </a>
         </div>
         </>
